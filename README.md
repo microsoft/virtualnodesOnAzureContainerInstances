@@ -57,7 +57,69 @@ Hard limitations
 - Using API server authorized IP ranges for AKS (because of the subnet delegation to ACI)
 
 ### Region Deployments
-Virtual nodes on Azure Container Instances is available in [all Public cloud regions where ACI is available](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-resource-and-quota-limits).
+Virtual nodes on Azure Container Instances is available in [all Public cloud regions where ACI is available](https://learn.microsoft.com/en-us/azure/container-instances/container-instances-resource-and-quota-limits) for non-confidential pods.
+
+Confidential pods may be deployed in the following regions:
+- Australia Central
+- Australia Central 2
+- Australia East
+- Australia Southeast
+- Austria East
+- Belgium Central
+- Brazil South
+- Brazil Southeast
+- Canada Central
+- Canada East
+- Central India
+- Central US
+- Chile Central
+- Denmark East
+- East Asia
+- East US
+- East US 2
+- France Central
+- France South
+- Germany North
+- Germany West Central
+- India South Central
+- Indonesia Central
+- Israel Central
+- Italy North
+- Japan East
+- Japan West
+- Korea Central
+- Korea South
+- Malaysia West
+- Mexico Central
+- New Zealand North
+- North Central US
+- North Europe
+- Norway East
+- Norway West
+- Poland Central
+- Saudi Arabia East
+- South Africa North
+- South Africa West
+- South Central US
+- South India
+- Southeast Asia
+- Southeast Asia 3
+- Spain Central
+- Sweden Central
+- Sweden South
+- Switzerland North
+- Switzerland West
+- Taiwan North
+- Taiwan Northwest
+- UAE Central
+- UAE North
+- UK South
+- UK West
+- West Central US
+- West Europe
+- West US
+- West US 2
+- West US 3
 
 ## Configuration Considerations
 ### virtual node Resourcing
