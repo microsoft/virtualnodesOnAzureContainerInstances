@@ -1,6 +1,10 @@
 # Summary of what was changed in each new release
 
 ## Chart Versions:
+### 1.3509.26120401
+- Ingesting security patches and dependency updates 🔐
+- Upgraded existing .NET code to .NET 10 ⬆️
+
 ### 1.3509.26111901
 - Ingesting security patches and dependency updates 🔐
 
