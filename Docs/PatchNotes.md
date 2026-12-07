@@ -3,7 +3,7 @@
 ## Chart Versions:
 ### 1.3509.26120401
 - Ingesting security patches and dependency updates 🔐
-- Updated Kubelet, ProxyCri and Admission Controller to .NET 10 ⬆️
+- Upgraded existing .NET code to .NET 10 ⬆️
 
 ### 1.3509.26111901
 - Ingesting security patches and dependency updates 🔐
